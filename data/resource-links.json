@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "updated_at": "2026-10-05",
+  "updated_at": "2026-12-18",
   "links": {
     "tt-a1i-archify": [
       {
@@ -1850,6 +1850,20 @@
         "kind": "download",
         "url": "https://github.com/morluto/rea/releases/latest",
         "description": "官方最新版本與發行紀錄。"
+      }
+    ],
+    "romanticamaj-awesome-video-toolkit": [
+      {
+        "label": "繁體中文工具清單",
+        "kind": "documentation",
+        "url": "https://github.com/romanticamaj/awesome-video-toolkit/blob/main/README.zh-TW.md",
+        "description": "按影片任務查工具、工作流程與授權提示。"
+      },
+      {
+        "label": "工具索引 JSON",
+        "kind": "documentation",
+        "url": "https://github.com/romanticamaj/awesome-video-toolkit/blob/main/data/tools.json",
+        "description": "給 AI 助手讀取的結構化工具索引。"
       }
     ]
   }
