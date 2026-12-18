@@ -161,3 +161,27 @@ test('video toolkit detail shows the copyable prompt and upstream links', async 
   await page.reload();
   await expect(dialog.locator('.resource-detail-notes')).toContainText('不要用 AI 生成畫面代替實拍');
 });
+
+for (const [id, title, link, expectedUrl, note] of [
+  ['jiro-build', 'Jiro', 'Jiro Builder 官方說明', 'https://jiro.build/builder', '原始碼匯出需付費'],
+  ['navbar-gallery', 'Navbar Gallery', '手機導覽案例', 'https://www.navbar.gallery/mobile-navigation', '不代表原網站素材可轉用'],
+  ['footer-design-gallery', 'Footer.design', '動態頁尾案例', 'https://www.footer.design/styles/animated', '不代表原網站素材可轉用'],
+  ['cta-gallery', 'CTA Gallery', '表單 CTA 案例', 'https://www.cta.gallery/categories/form', '不代表原網站素材可轉用'],
+]) {
+  test(`design resource ${id} is discoverable and keeps usage limits on reload`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/');
+    await page.locator('#search').fill(title);
+    const card = page.locator('.card').filter({ hasText: title });
+    await expect(card).toHaveCount(1);
+    await card.locator('.card-detail-hit').click();
+    const dialog = page.locator('#resource-detail-dialog');
+    await expect(dialog).toBeVisible();
+    await expect(page).toHaveURL(new RegExp('resource=' + id));
+    await expect(dialog.getByRole('link', { name: link })).toHaveAttribute('href', expectedUrl);
+    await expect(dialog.locator('.resource-detail-notes')).toContainText(note);
+    await page.reload();
+    await expect(dialog.locator('.resource-detail-title')).toContainText(title);
+    await expect(dialog.locator('.resource-detail-notes')).toContainText(note);
+  });
+}

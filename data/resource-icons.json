@@ -429,6 +429,22 @@
     "romanticamaj-awesome-video-toolkit": {
       "url": "https://avatars.githubusercontent.com/u/24642347?v=4",
       "source": "github-owner-avatar-256"
+    },
+    "jiro-build": {
+      "url": "https://qookey109-pixel.github.io/ai-resource-hub/assets/qookey-logo.svg",
+      "source": "resource-hub-fallback-no-asset-copy"
+    },
+    "navbar-gallery": {
+      "url": "https://qookey109-pixel.github.io/ai-resource-hub/assets/qookey-logo.svg",
+      "source": "resource-hub-fallback-no-asset-copy"
+    },
+    "footer-design-gallery": {
+      "url": "https://qookey109-pixel.github.io/ai-resource-hub/assets/qookey-logo.svg",
+      "source": "resource-hub-fallback-no-asset-copy"
+    },
+    "cta-gallery": {
+      "url": "https://qookey109-pixel.github.io/ai-resource-hub/assets/qookey-logo.svg",
+      "source": "resource-hub-fallback-no-asset-copy"
     }
   }
 }

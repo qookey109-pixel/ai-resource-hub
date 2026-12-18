@@ -1865,6 +1865,38 @@
         "url": "https://github.com/romanticamaj/awesome-video-toolkit/blob/main/data/tools.json",
         "description": "給 AI 助手讀取的結構化工具索引。"
       }
+    ],
+    "jiro-build": [
+      {
+        "label": "Jiro Builder 官方說明",
+        "kind": "documentation",
+        "url": "https://jiro.build/builder",
+        "description": "核對免費模板與付費的 AI 編輯、原始碼匯出等功能。"
+      }
+    ],
+    "navbar-gallery": [
+      {
+        "label": "手機導覽案例",
+        "kind": "gallery",
+        "url": "https://www.navbar.gallery/mobile-navigation",
+        "description": "依手機畫面比較選單及導覽方式。"
+      }
+    ],
+    "footer-design-gallery": [
+      {
+        "label": "動態頁尾案例",
+        "kind": "gallery",
+        "url": "https://www.footer.design/styles/animated",
+        "description": "查看動態頁尾的呈現方式，實作時仍應兼顧低效能與減少動態設定。"
+      }
+    ],
+    "cta-gallery": [
+      {
+        "label": "表單 CTA 案例",
+        "kind": "gallery",
+        "url": "https://www.cta.gallery/categories/form",
+        "description": "比較表單按鈕及操作文案。"
+      }
     ]
   }
 }
