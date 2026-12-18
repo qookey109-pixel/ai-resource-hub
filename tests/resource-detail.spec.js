@@ -148,3 +148,16 @@ test('detail dialog exposes its summary and keeps global search shortcut inactiv
   await expect(page.locator('#search')).not.toBeFocused();
   await expect(dialog).toBeVisible();
 });
+
+
+test('video toolkit detail shows the copyable prompt and upstream links', async ({ page }) => {
+  await page.goto('/?resource=romanticamaj-awesome-video-toolkit');
+  const dialog = page.locator('#resource-detail-dialog');
+  await expect(dialog).toBeVisible();
+  await expect(dialog.locator('.resource-detail-title')).toContainText('Awesome Video Toolkit');
+  await expect(dialog.locator('.resource-detail-notes')).toContainText("請用我提供的遊戲實拍素材剪成 25 秒預告。保留接近路口、轉彎、駛離三段，依序呈現。不要用 AI 生成畫面代替實拍；缺少哪段就標出，不要補造。輸出前確認手機上能看清楚轉角和字幕。");
+  await expect(dialog.getByRole('link', { name: '繁體中文工具清單' })).toHaveAttribute('href', 'https://github.com/romanticamaj/awesome-video-toolkit/blob/main/README.zh-TW.md');
+  await expect(dialog.getByRole('link', { name: '工具索引 JSON' })).toHaveAttribute('href', 'https://github.com/romanticamaj/awesome-video-toolkit/blob/main/data/tools.json');
+  await page.reload();
+  await expect(dialog.locator('.resource-detail-notes')).toContainText('不要用 AI 生成畫面代替實拍');
+});

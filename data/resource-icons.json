@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2",
-  "updated_at": "2026-10-05",
+  "updated_at": "2026-12-18",
   "icons": {
     "emil-kowalski-skills": {
       "url": "https://github.com/emilkowalski.png?size=256",
@@ -425,6 +425,10 @@
     "morluto-rea": {
       "url": "https://github.com/morluto.png?size=256",
       "source": "github-owner-avatar-256-fallback-no-project-logo"
+    },
+    "romanticamaj-awesome-video-toolkit": {
+      "url": "https://avatars.githubusercontent.com/u/24642347?v=4",
+      "source": "github-owner-avatar-256"
     }
   }
 }
