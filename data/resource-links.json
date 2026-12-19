@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "links": {
     "tt-a1i-archify": [
       {
@@ -1896,6 +1896,32 @@
         "kind": "gallery",
         "url": "https://www.cta.gallery/categories/form",
         "description": "比較表單按鈕及操作文案。"
+      }
+    ],
+    "openai-cookbook": [
+      {
+        "label": "官方 Cookbook",
+        "kind": "documentation",
+        "url": "https://developers.openai.com/cookbook",
+        "description": "依主題瀏覽官方範例與指南。"
+      },
+      {
+        "label": "Evals 驗收指南",
+        "kind": "documentation",
+        "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+        "description": "定義可觀察的通過條件、測試資料與比較方式。"
+      },
+      {
+        "label": "Structured Outputs 結構化輸出",
+        "kind": "documentation",
+        "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+        "description": "用 JSON Schema 約束輸出欄位，內容仍須由程式核對。"
+      },
+      {
+        "label": "OpenAI API 定價",
+        "kind": "documentation",
+        "url": "https://openai.com/api/pricing/",
+        "description": "查看實際執行 API 範例可能產生的費用。"
       }
     ]
   }

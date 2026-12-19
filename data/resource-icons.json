@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "icons": {
     "emil-kowalski-skills": {
       "url": "https://github.com/emilkowalski.png?size=256",
@@ -445,6 +445,10 @@
     "cta-gallery": {
       "url": "https://qookey109-pixel.github.io/ai-resource-hub/assets/qookey-logo.svg",
       "source": "resource-hub-fallback-no-asset-copy"
+    },
+    "openai-cookbook": {
+      "url": "https://avatars.githubusercontent.com/u/14957082?v=4&s=256",
+      "source": "github-owner-avatar-256"
     }
   }
 }
