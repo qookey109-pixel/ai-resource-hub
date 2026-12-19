@@ -7,7 +7,7 @@ Status date: 2026-12-19 (Asia/Taipei)
 - Repository: `qookey109-pixel/ai-resource-hub`
 - Authority: GitHub `main`
 - Website: `https://qookey109-pixel.github.io/ai-resource-hub/`
-- Current canonical catalog size: **112 resources**
+- Current canonical catalog size: **113 resources**
 - Catalog identity authority: `data/resources.json`
 
 ## Production baseline
@@ -43,9 +43,9 @@ Quality gates:
 
 Data quality snapshot:
 
-- supplemental official links: **112 / 112 resources (100%)**
-- icon registry coverage: **112 / 112 resources**
-- icon sources (mutually exclusive): **49 official-labelled**, **25 GitHub-avatar**, **30 fallback-labelled**, **8 domain-favicon**
+- supplemental official links: **113 / 113 resources (100%)**
+- icon registry coverage: **113 / 113 resources**
+- icon sources (mutually exclusive): **49 official-labelled**, **26 GitHub-avatar**, **30 fallback-labelled**, **8 domain-favicon**
 - metadata freshness: Resource Health emits `last_checked` age buckets as evidence only; freshness never rewrites catalog metadata or changes triage state by itself
 
 ## Product position

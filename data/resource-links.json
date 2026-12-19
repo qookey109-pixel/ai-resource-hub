@@ -1923,6 +1923,38 @@
         "url": "https://openai.com/api/pricing/",
         "description": "查看實際執行 API 範例可能產生的費用。"
       }
+    ],
+    "datawhale-hello-agents": [
+      {
+        "label": "官方線上教材",
+        "kind": "website",
+        "url": "https://datawhalechina.github.io/hello-agents/",
+        "description": "以瀏覽器閱讀原始中文教材。"
+      },
+      {
+        "label": "第 9 章：上下文工程",
+        "kind": "documentation",
+        "url": "https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter9/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E4%B8%8A%E4%B8%8B%E6%96%87%E5%B7%A5%E7%A8%8B.md",
+        "description": "了解如何選擇任務相關資訊和保留交接紀錄。"
+      },
+      {
+        "label": "第 12 章：Agent 評估",
+        "kind": "documentation",
+        "url": "https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter12/%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0%20%E6%99%BA%E8%83%BD%E4%BD%93%E6%80%A7%E8%83%BD%E8%AF%84%E4%BC%B0.md",
+        "description": "參考評估方式，撰寫可重複執行的驗收案例。"
+      },
+      {
+        "label": "第 8 章：記憶與檢索",
+        "kind": "documentation",
+        "url": "https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter8/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E8%AE%B0%E5%BF%86%E4%B8%8E%E6%A3%80%E7%B4%A2.md",
+        "description": "了解如何按需檢索資料，不必把所有文件送往外部服務。"
+      },
+      {
+        "label": "教材授權",
+        "kind": "documentation",
+        "url": "https://github.com/datawhalechina/hello-agents/blob/main/LICENSE.txt",
+        "description": "核對 CC BY-NC-SA 4.0 的署名、非商業與相同方式分享條件。"
+      }
     ]
   }
 }
