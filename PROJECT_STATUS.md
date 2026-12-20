@@ -58,6 +58,7 @@ Data quality snapshot:
 ## Current maintenance boundary
 
 - Catalog changes must preserve stable resource IDs and canonical URLs.
+- Moved/renamed upstream GitHub repositories update the existing resource card in place; observed shared redirect targets require identity review before removal.
 - Supplemental links never create a second identity.
 - Shared interaction counts must not be reset during catalog or UI maintenance.
 - Pages publishes an allowlisted static artifact rather than the repository root.
