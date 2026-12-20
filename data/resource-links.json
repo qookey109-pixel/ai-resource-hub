@@ -606,10 +606,10 @@
     ],
     "trailhq-graft": [
       {
-        "label": "Graft 官方網站",
+        "label": "Trail Code 官方網站",
         "kind": "website",
-        "url": "https://graft.nanonets.ai",
-        "description": "官方產品頁、使用方式與功能介紹。"
+        "url": "https://trailhq.com/trail-code",
+        "description": "Trail Code（原 Graft）官方產品頁與功能、安裝說明。"
       },
       {
         "label": "Telemetry 說明",
@@ -618,10 +618,10 @@
         "description": "官方匿名 telemetry 收集欄位、隱私邊界與退出方式。"
       },
       {
-        "label": "Graft npm",
+        "label": "Trail Code npm",
         "kind": "website",
-        "url": "https://www.npmjs.com/package/@nanonets/graft",
-        "description": "官方 npm 套件與版本資訊。"
+        "url": "https://www.npmjs.com/package/@trailhq/trail-code",
+        "description": "Trail Code 目前維護的官方 npm 套件與安裝資訊。"
       }
     ],
     "msitarzewski-agency-agents": [
