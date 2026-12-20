@@ -23,6 +23,44 @@ test('catalog renders canonical resources without runtime errors', async ({ page
   expect(pageErrors).toEqual([]);
 });
 
+test('rendered resource cards have unique destinations even when names differ', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('#resource-grid .card')).toHaveCount(resources.length);
+
+  const destinations = await page.locator('#resource-grid .card').evaluateAll((cards) =>
+    cards.map((card) => ({
+      name: card.querySelector('.name')?.textContent?.trim(),
+      url: card.querySelector('a.visit')?.href
+    }))
+  );
+
+  const normalise = (raw) => {
+    const url = new URL(raw);
+    const host = url.hostname.toLowerCase().replace(/^www\\./, '');
+    let path = url.pathname.replace(/\\/+$/, '') || '/';
+    if (host === 'github.com') path = path.toLowerCase().replace(/\\.git$/, '');
+    const tracking = new Set(['fbclid', 'gclid', 'gbraid', 'wbraid', 'msclkid', 'mc_cid', 'mc_eid']);
+    for (const key of [...url.searchParams.keys()]) {
+      if (key.toLowerCase().startsWith('utm_') || tracking.has(key.toLowerCase())) {
+        url.searchParams.delete(key);
+      }
+    }
+    url.searchParams.sort();
+    return host + path + (url.searchParams.toString() ? '?' + url.searchParams : '');
+  };
+
+  const seen = new Map();
+  const duplicates = [];
+  for (const item of destinations) {
+    const key = normalise(item.url);
+    if (seen.has(key)) duplicates.push({ destination: key, cards: [seen.get(key), item.name] });
+    else seen.set(key, item.name);
+  }
+
+  expect(duplicates, 'Cards with different titles must not point to the same canonical URL').toEqual([]);
+});
+
+
 test('mobile layout has no horizontal page overflow', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
