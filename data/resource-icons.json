@@ -461,6 +461,18 @@
     "ritonchain-opentick": {
       "url": "https://github.com/RitOnchain.png?size=256",
       "source": "github-owner-avatar-256"
+    },
+    "shiyu-coder-kronos": {
+      "url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/figures/logo.png",
+      "source": "official-repository-project-logo"
+    },
+    "google-research-timesfm": {
+      "url": "https://github.com/google-research.png?size=256",
+      "source": "github-organization-avatar-256"
+    },
+    "jakeschincariol-day-trader-skill": {
+      "url": "https://github.com/Jakeschincariol.png?size=256",
+      "source": "github-owner-avatar-256"
     }
   }
 }

@@ -1995,6 +1995,42 @@
         "url": "https://ritonchain.github.io/opentick/",
         "description": "官方瀏覽器版行情圖表與模擬交易示範。"
       }
+    ],
+    "shiyu-coder-kronos": [
+      {
+        "label": "Kronos 研究論文",
+        "kind": "documentation",
+        "url": "https://arxiv.org/abs/2508.02739",
+        "description": "官方 README 列出的模型架構與實驗研究論文。"
+      },
+      {
+        "label": "Kronos 線上示範",
+        "kind": "demo",
+        "url": "https://shiyu-coder.github.io/Kronos-demo/",
+        "description": "官方提供的金融 K 線預測視覺化示範。"
+      }
+    ],
+    "google-research-timesfm": [
+      {
+        "label": "TimesFM 官方模型集合",
+        "kind": "download",
+        "url": "https://huggingface.co/collections/google/timesfm-release-66e4be5fdb56e960c1e482a6",
+        "description": "官方 README 列出的 2.5 及較早版本模型權重集合。"
+      },
+      {
+        "label": "TimesFM 研究論文",
+        "kind": "documentation",
+        "url": "https://arxiv.org/abs/2310.10688",
+        "description": "官方列出的通用時間序列基礎模型研究論文。"
+      }
+    ],
+    "jakeschincariol-day-trader-skill": [
+      {
+        "label": "風控技能文件",
+        "kind": "documentation",
+        "url": "https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-risk/SKILL.md",
+        "description": "專案的風控檢查和拒絕條件設計文件，供研究參考。"
+      }
     ]
   }
 }
