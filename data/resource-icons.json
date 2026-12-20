@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "icons": {
     "emil-kowalski-skills": {
       "url": "https://github.com/emilkowalski.png?size=256",
@@ -453,6 +453,14 @@
     "datawhale-hello-agents": {
       "url": "https://avatars.githubusercontent.com/u/46047812?v=4&s=256",
       "source": "github-owner-avatar-256"
+    },
+    "skills-sh-directory": {
+      "url": "https://www.google.com/s2/favicons?sz=128&domain_url=https://skills.sh",
+      "source": "domain-favicon-128"
+    },
+    "tauric-ai-platform": {
+      "url": "https://www.google.com/s2/favicons?sz=128&domain_url=https://tauric.ai",
+      "source": "domain-favicon-128"
     }
   }
 }
