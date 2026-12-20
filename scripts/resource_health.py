@@ -241,7 +241,7 @@ def validate_catalog(
             if parsed.scheme not in {"http", "https"} or not parsed.netloc:
                 errors.append(f"{prefix}.url: must be an absolute http(s) URL")
             else:
-                normalized = normalize_url(url)
+                normalized = canonical_destination(url)
                 previous_id = seen_urls.get(normalized)
                 if previous_id:
                     errors.append(f"{prefix}.url: duplicate canonical URL also used by {previous_id!r}")
@@ -378,6 +378,50 @@ def normalize_url(url: str) -> str:
     parsed = parse.urlparse(url)
     path = parsed.path.rstrip("/") or "/"
     return parse.urlunparse((parsed.scheme.lower(), parsed.netloc.lower(), path, "", parsed.query, ""))
+
+
+def canonical_destination(url: str) -> str:
+    """Compare resource destinations, ignoring cosmetic URL and tracking differences.
+
+    GitHub repository owner/name segments are case-insensitive. Other URL paths
+    retain case because some servers distinguish them. This does not resolve
+    redirects; the observational report compares final URLs separately.
+    """
+    parsed = parse.urlparse(url)
+    host = (parsed.hostname or "").lower().removeprefix("www.")
+    port = parsed.port
+    if port and not ((parsed.scheme == "https" and port == 443) or (parsed.scheme == "http" and port == 80)):
+        host = f"{host}:{port}"
+    path = parsed.path.rstrip("/") or "/"
+    if host == "github.com":
+        path = path.lower()
+        if path.endswith(".git"):
+            path = path[:-4]
+    tracking = {"fbclid", "gclid", "gbraid", "wbraid", "msclkid", "mc_cid", "mc_eid"}
+    query_pairs = [
+        (key, value)
+        for key, value in parse.parse_qsl(parsed.query, keep_blank_values=True)
+        if not key.lower().startswith("utm_") and key.lower() not in tracking
+    ]
+    query = parse.urlencode(sorted(query_pairs))
+    return f"{host}{path}" + (f"?{query}" if query else "")
+
+
+def redirect_destination_collisions(resources: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Report only *observed* 2xx final-target collisions, without deleting data."""
+    destinations: dict[str, list[str]] = {}
+    for item in resources:
+        observation = item.get("url_check", {})
+        final_url = observation.get("final_url")
+        if observation.get("status") != "reachable" or not final_url:
+            continue
+        key = canonical_destination(final_url)
+        destinations.setdefault(key, []).append(item["id"])
+    return [
+        {"final_destination": key, "resource_ids": sorted(ids)}
+        for key, ids in sorted(destinations.items())
+        if len(ids) > 1
+    ]
 
 
 def check_url(url: str, timeout: int) -> UrlResult:
@@ -523,6 +567,7 @@ def markdown_report(report: dict[str, Any]) -> str:
         f"- Reachable: {summary['reachable']}",
         f"- Restricted / rate-limited: {summary['restricted']}",
         f"- Redirected: {summary['redirected']}",
+        f"- Observed same-final-destination groups (review only): {summary['final_destination_duplicate_groups']}",
         f"- Broken (404/410): {summary['broken']}",
         f"- Transient/network/other errors: {summary['errors']}",
         f"- GitHub repositories observed: {summary['github_checked']}",
@@ -571,7 +616,22 @@ def markdown_report(report: dict[str, Any]) -> str:
                 f"{markdown_cell(gh['repository'] or '—')} | {markdown_cell(note_text)} |"
             )
 
-    lines.extend(["", "## Machine-readable output", "", "See the accompanying `resource-health.json` artifact.", ""])
+    lines.extend(["", "## Potential duplicate destinations", ""])
+    collisions = report.get("redirect_destination_collisions", [])
+    if collisions:
+        lines.extend([
+            "| Final destination | Resource IDs |",
+            "| --- | --- |",
+        ])
+        for collision in collisions:
+            destination = collision["final_destination"]
+            ids = ", ".join(collision["resource_ids"])
+            lines.append(f"| `{markdown_cell(destination)}` | `{markdown_cell(ids)}` |")
+        lines.append("")
+    else:
+        lines.extend(["No observed final-destination collisions among reachable URLs.", ""])
+
+    lines.extend(["## Machine-readable output", "", "See the accompanying `resource-health.json` artifact.", ""])
     return "\n".join(lines)
 
 
@@ -667,8 +727,10 @@ def run(args: argparse.Namespace) -> int:
             }
         )
 
+    collisions = redirect_destination_collisions(results)
     summary = {
         "total": len(results),
+        "final_destination_duplicate_groups": len(collisions),
         "reachable": sum(item["url_check"]["status"] == "reachable" for item in results),
         "restricted": sum(item["url_check"]["status"] == "restricted" for item in results),
         "redirected": sum(bool(item["url_check"]["redirected"]) for item in results),
@@ -689,6 +751,7 @@ def run(args: argparse.Namespace) -> int:
         "generated_at": generated_at.isoformat(),
         "catalog_path": str(args.catalog),
         "summary": summary,
+        "redirect_destination_collisions": collisions,
         "resources": results,
     }
 

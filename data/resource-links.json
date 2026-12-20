@@ -370,7 +370,7 @@
       {
         "label": "OmniRoute 最新版本下載",
         "kind": "download",
-        "url": "https://github.com/diegosouzapw/OmniRoute/releases/latest",
+        "url": "https://github.com/cheaper-inference/OmniRoute/releases/latest",
         "description": "官方 GitHub 最新 Release，可查看目前穩定版本與 Desktop 平台安裝檔。"
       }
     ],
@@ -606,22 +606,22 @@
     ],
     "trailhq-graft": [
       {
-        "label": "Graft 官方網站",
+        "label": "Trail Code 官方網站",
         "kind": "website",
-        "url": "https://graft.nanonets.ai",
-        "description": "官方產品頁、使用方式與功能介紹。"
+        "url": "https://trailhq.com/trail-code",
+        "description": "Trail Code（原 Graft）官方產品頁與功能、安裝說明。"
       },
       {
         "label": "Telemetry 說明",
         "kind": "documentation",
-        "url": "https://github.com/trailhq/Graft/blob/main/TELEMETRY.md",
+        "url": "https://github.com/trailhq/Trail-Code/blob/main/TELEMETRY.md",
         "description": "官方匿名 telemetry 收集欄位、隱私邊界與退出方式。"
       },
       {
-        "label": "Graft npm",
+        "label": "Trail Code npm",
         "kind": "website",
-        "url": "https://www.npmjs.com/package/@nanonets/graft",
-        "description": "官方 npm 套件與版本資訊。"
+        "url": "https://www.npmjs.com/package/@trailhq/trail-code",
+        "description": "Trail Code 目前維護的官方 npm 套件與安裝資訊。"
       }
     ],
     "msitarzewski-agency-agents": [
@@ -668,13 +668,13 @@
       {
         "label": "Provider Guide",
         "kind": "documentation",
-        "url": "https://github.com/calesthio/OpenMontage/blob/main/docs/PROVIDERS.md",
+        "url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md",
         "description": "影片、圖片、TTS 等 provider 與 API 設定說明。"
       },
       {
         "label": "Agent Guide",
         "kind": "documentation",
-        "url": "https://github.com/calesthio/OpenMontage/blob/main/AGENT_GUIDE.md",
+        "url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/AGENT_GUIDE.md",
         "description": "讓 Coding Agent 正確使用 OpenMontage pipelines 的操作契約。"
       }
     ],
@@ -928,13 +928,13 @@
       {
         "label": "LibreChat README",
         "kind": "documentation",
-        "url": "https://github.com/danny-avila/LibreChat/blob/main/README.md",
+        "url": "https://github.com/LibreChat-AI/LibreChat/blob/main/README.md",
         "description": "官方功能、模型支援、Agents、MCP 與部署入口。"
       },
       {
         "label": "LibreChat License",
         "kind": "documentation",
-        "url": "https://github.com/danny-avila/LibreChat/blob/main/LICENSE",
+        "url": "https://github.com/LibreChat-AI/LibreChat/blob/main/LICENSE",
         "description": "官方 MIT License。"
       }
     ],
@@ -1016,19 +1016,19 @@
       {
         "label": "Flowsint README",
         "kind": "documentation",
-        "url": "https://github.com/reconurge/flowsint/blob/main/README.md",
+        "url": "https://github.com/flowsint/flowsint/blob/main/README.md",
         "description": "官方安裝、Enrichers、架構與安全部署說明。"
       },
       {
         "label": "Flowsint Ethics",
         "kind": "documentation",
-        "url": "https://github.com/reconurge/flowsint/blob/main/ETHICS.md",
+        "url": "https://github.com/flowsint/flowsint/blob/main/ETHICS.md",
         "description": "官方合法與倫理使用規範。"
       },
       {
         "label": "Flowsint License",
         "kind": "documentation",
-        "url": "https://github.com/reconurge/flowsint/blob/main/LICENSE",
+        "url": "https://github.com/flowsint/flowsint/blob/main/LICENSE",
         "description": "官方 Apache-2.0 License。"
       }
     ],
@@ -1326,19 +1326,19 @@
       {
         "label": "Awesome Agent Skills README",
         "kind": "documentation",
-        "url": "https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md",
+        "url": "https://github.com/VoltAgent/claude-code-skills/blob/main/README.md",
         "description": "官方 Agent Skills 清單、相容工具與收錄說明。"
       },
       {
         "label": "Awesome Agent Skills Contributing",
         "kind": "documentation",
-        "url": "https://github.com/VoltAgent/awesome-agent-skills/blob/main/CONTRIBUTING.md",
+        "url": "https://github.com/VoltAgent/claude-code-skills/blob/main/CONTRIBUTING.md",
         "description": "官方提交與維護規則。"
       },
       {
         "label": "Awesome Agent Skills License",
         "kind": "documentation",
-        "url": "https://github.com/VoltAgent/awesome-agent-skills/blob/main/LICENSE",
+        "url": "https://github.com/VoltAgent/claude-code-skills/blob/main/LICENSE",
         "description": "官方 MIT License。"
       }
     ],
@@ -1346,7 +1346,7 @@
       {
         "label": "OpenExecutive README",
         "kind": "documentation",
-        "url": "https://github.com/SenteLabsAI/OpenExecutive/blob/main/README.md",
+        "url": "https://github.com/ForeactLabs/OpenExecutive/blob/main/README.md",
         "description": "官方功能、八個 specialist agents、整合與部署概覽。"
       },
       {
@@ -1364,13 +1364,13 @@
       {
         "label": "OpenExecutive Security",
         "kind": "documentation",
-        "url": "https://github.com/SenteLabsAI/OpenExecutive/blob/main/SECURITY.md",
+        "url": "https://github.com/ForeactLabs/OpenExecutive/blob/main/SECURITY.md",
         "description": "官方安全政策、漏洞回報方式與目前存取控制邊界。"
       },
       {
         "label": "OpenExecutive License",
         "kind": "documentation",
-        "url": "https://github.com/SenteLabsAI/OpenExecutive/blob/main/LICENSE",
+        "url": "https://github.com/ForeactLabs/OpenExecutive/blob/main/LICENSE",
         "description": "官方 Apache-2.0 License。"
       }
     ],
@@ -1816,19 +1816,19 @@
       {
         "label": "Hindsight Documentation",
         "kind": "documentation",
-        "url": "https://hindsight.vectorize.io/",
+        "url": "https://hindsight.ai/oss",
         "description": "官方文件，涵蓋安裝、核心記憶概念、SDK、MCP、Coding Agent 與部署。"
       },
       {
         "label": "Hindsight Integrations",
         "kind": "documentation",
-        "url": "https://hindsight.vectorize.io/integrations",
+        "url": "https://hindsight.ai/oss/integrations",
         "description": "官方整合目錄，可查看 Coding Agents、Agent Frameworks 與其他平台的接入方式。"
       },
       {
         "label": "Hindsight Benchmarks",
         "kind": "website",
-        "url": "https://benchmarks.hindsight.vectorize.io/",
+        "url": "https://benchmarks.hindsight.ai/",
         "description": "官方持續更新的長期記憶 benchmark 結果與比較頁。"
       }
     ],
