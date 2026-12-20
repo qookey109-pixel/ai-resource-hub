@@ -282,10 +282,6 @@
       "url": "https://raw.githubusercontent.com/666ghj/MiroFish/main/static/image/MiroFish_logo_compressed.jpeg",
       "source": "official-repository-project-logo"
     },
-    "tauricresearch-tradingagents": {
-      "url": "https://github.com/TauricResearch.png?size=256",
-      "source": "github-organization-avatar-256"
-    },
     "danny-avila-librechat": {
       "url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/client/public/assets/logo.svg",
       "source": "official-repository-project-logo-svg"
@@ -461,6 +457,10 @@
     "tauric-ai-platform": {
       "url": "https://www.google.com/s2/favicons?sz=128&domain_url=https://tauric.ai",
       "source": "domain-favicon-128"
+    },
+    "ritonchain-opentick": {
+      "url": "https://github.com/RitOnchain.png?size=256",
+      "source": "github-owner-avatar-256"
     }
   }
 }
