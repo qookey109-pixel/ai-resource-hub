@@ -36,9 +36,14 @@ test('rendered resource cards have unique destinations even when names differ', 
 
   const normalise = (raw) => {
     const url = new URL(raw);
-    const host = url.hostname.toLowerCase().replace(/^www\\./, '');
-    let path = url.pathname.replace(/\\/+$/, '') || '/';
-    if (host === 'github.com') path = path.toLowerCase().replace(/\\.git$/, '');
+    const originalHost = url.hostname.toLowerCase();
+    const host = originalHost.startsWith('www.') ? originalHost.slice(4) : originalHost;
+    let path = url.pathname;
+    while (path.length > 1 && path.endsWith('/')) path = path.slice(0, -1);
+    if (host === 'github.com') {
+      path = path.toLowerCase();
+      if (path.endsWith('.git')) path = path.slice(0, -4);
+    }
     const tracking = new Set(['fbclid', 'gclid', 'gbraid', 'wbraid', 'msclkid', 'mc_cid', 'mc_eid']);
     for (const key of [...url.searchParams.keys()]) {
       if (key.toLowerCase().startsWith('utm_') || tracking.has(key.toLowerCase())) {
