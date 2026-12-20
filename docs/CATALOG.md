@@ -38,6 +38,8 @@ A supplemental registry must never override resource identity.
 
 Stable IDs should not change only because a display name changes.
 
+Moved GitHub repositories keep the same resource ID: update their canonical URL to the current `owner/repo` rather than adding a second card for the old alias. Exact and cosmetically equivalent URLs must be unique even when titles differ. The Resource Health report also groups observed final destinations after redirects; these groups require a manual identity check before deleting anything, because different tools can legitimately share a login or landing page.
+
 ### Enums
 
 `type`:
