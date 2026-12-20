@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "links": {
     "tt-a1i-archify": [
       {
@@ -910,6 +910,12 @@
         "kind": "documentation",
         "url": "https://github.com/TauricResearch/TradingAgents/blob/main/LICENSE",
         "description": "官方 Apache-2.0 License。"
+      },
+      {
+        "label": "TradingAgents 官方研究介紹",
+        "kind": "documentation",
+        "url": "https://tauric.ai/research/tradingagents",
+        "description": "Tauric Research 官方對 TradingAgents 框架與研究論文的介紹。"
       }
     ],
     "danny-avila-librechat": [
@@ -1954,6 +1960,52 @@
         "kind": "documentation",
         "url": "https://github.com/datawhalechina/hello-agents/blob/main/LICENSE.txt",
         "description": "核對 CC BY-NC-SA 4.0 的署名、非商業與相同方式分享條件。"
+      }
+    ],
+    "skills-sh-directory": [
+      {
+        "label": "skills.sh 官方文件",
+        "kind": "documentation",
+        "url": "https://skills.sh/docs",
+        "description": "官方 Skills 發現、安裝、排行榜與相容性說明。"
+      },
+      {
+        "label": "Skills CLI 開源程式碼",
+        "kind": "github",
+        "url": "https://github.com/vercel-labs/skills",
+        "description": "官方開源 CLI 專案，可檢查原始碼、安裝行為與版本。"
+      },
+      {
+        "label": "Skills CLI 指令參考",
+        "kind": "documentation",
+        "url": "https://skills.sh/docs/cli",
+        "description": "查閱搜尋、安裝、更新和管理 Agent Skills 的指令。"
+      }
+    ],
+    "tauric-ai-platform": [
+      {
+        "label": "Tauric API 文件",
+        "kind": "documentation",
+        "url": "https://docs.tauric.ai/",
+        "description": "市場資料、研究 API、模型推理和 MCP 官方文件。"
+      },
+      {
+        "label": "Tauric MCP 連接指南",
+        "kind": "documentation",
+        "url": "https://docs.tauric.ai/get-started/mcp",
+        "description": "帳號授權、MCP 連接方式及操作權限說明。"
+      },
+      {
+        "label": "Tauric 額度與使用量",
+        "kind": "documentation",
+        "url": "https://docs.tauric.ai/get-started/limits-and-usage",
+        "description": "了解帳號層級、每日信用額度、速率限制和 AI 用量。"
+      },
+      {
+        "label": "Tauric API 參考",
+        "kind": "api",
+        "url": "https://api.tauric.ai/docs",
+        "description": "官方資料和研究功能的 API 端點參考。"
       }
     ]
   }
