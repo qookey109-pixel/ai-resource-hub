@@ -27,8 +27,14 @@ test('exact and prefix name searches stay top-ranked', async ({ page }) => {
   await page.goto('/');
 
   const search = page.locator('#search');
+  for (const name of ['OpenTick', 'Kronos', 'Google TimesFM 2.5', 'Day Trader Skill']) {
+    await search.fill(name);
+    await expect(page.locator('.card').first().locator('.name')).toHaveText(name);
+    await expect(page.locator('.name').and(page.getByText(name, { exact: true }))).toHaveCount(1);
+  }
+
   await search.fill('TradingAgents');
-  await expect(page.locator('.card').first().locator('.name')).toHaveText('TradingAgents');
+  await expect(page.locator('.card').filter({ has: page.locator('.name', { hasText: /^TradingAgents$/ }) })).toHaveCount(0);
 
   await search.fill('Hermes Back');
   await expect(page.locator('.card').first().locator('.name')).toHaveText('Hermes BackSearch Plugin');
@@ -119,7 +125,7 @@ test('Taiwan virtual-currency wording discovers crypto resources', async ({ page
   await search.fill('虛擬貨幣');
 
   await expect(page.locator('.card')).not.toHaveCount(0);
-  await expect(page.locator('.card', { hasText: 'TradingAgents' })).toHaveCount(1);
+  await expect(page.locator('.card', { hasText: 'OpenTick' })).toHaveCount(1);
 });
 
 
@@ -165,7 +171,7 @@ test('natural Traditional Chinese search phrases are tokenized by intent', async
     ['找 AI 代理人工具', 'Agent-Native'],
     ['有沒有智能體資源', 'Agent-Native'],
     ['免費網頁設計資源', 'GetLayers'],
-    ['我想找虛擬貨幣交易工具', 'TradingAgents'],
+    ['我想找虛擬貨幣交易工具', 'OpenTick'],
     ['幫我找資安掃描工具', 'Hermes Snyk Plugin'],
     ['我要做簡報', 'NESA-SLIDE'],
     ['找免費語音工具', 'ElevenLabs']
@@ -199,8 +205,8 @@ test('real-world Traditional Chinese search QA corpus keeps relevant resources d
     ['找影片剪輯工具', 'OpenMontage'],
     ['想自動產生短影片', 'MoneyPrinterTurbo'],
     ['有沒有 AI 短劇編劇', 'AI 短劇編劇'],
-    ['找虛擬貨幣交易研究工具', 'TradingAgents'],
-    ['有沒有 AI 交易代理人', 'TradingAgents'],
+    ['找虛擬貨幣交易研究工具', 'Kronos'],
+    ['有沒有 AI 交易代理人', 'Day Trader Skill'],
     ['想看金融市場終端', 'Fincept Terminal'],
     ['找世界市場監控工具', 'World Monitor'],
     ['幫我找 SAST 掃描', 'Hermes Snyk Plugin'],
