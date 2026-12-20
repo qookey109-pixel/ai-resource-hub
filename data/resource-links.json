@@ -898,26 +898,6 @@
         "description": "官方 GNU AGPL-3.0 License。"
       }
     ],
-    "tauricresearch-tradingagents": [
-      {
-        "label": "TradingAgents README",
-        "kind": "documentation",
-        "url": "https://github.com/TauricResearch/TradingAgents/blob/main/README.md",
-        "description": "官方 Multi-Agent Trading 架構、CLI、Provider、Markets 與研究用途說明。"
-      },
-      {
-        "label": "TradingAgents License",
-        "kind": "documentation",
-        "url": "https://github.com/TauricResearch/TradingAgents/blob/main/LICENSE",
-        "description": "官方 Apache-2.0 License。"
-      },
-      {
-        "label": "TradingAgents 官方研究介紹",
-        "kind": "documentation",
-        "url": "https://tauric.ai/research/tradingagents",
-        "description": "Tauric Research 官方對 TradingAgents 框架與研究論文的介紹。"
-      }
-    ],
     "danny-avila-librechat": [
       {
         "label": "LibreChat 官方文件",
@@ -2006,6 +1986,14 @@
         "kind": "api",
         "url": "https://api.tauric.ai/docs",
         "description": "官方資料和研究功能的 API 端點參考。"
+      }
+    ],
+    "ritonchain-opentick": [
+      {
+        "label": "線上示範",
+        "kind": "demo",
+        "url": "https://ritonchain.github.io/opentick/",
+        "description": "官方瀏覽器版行情圖表與模擬交易示範。"
       }
     ]
   }
