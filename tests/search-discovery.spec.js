@@ -272,3 +272,17 @@ test('broad synonym expansion does not swamp high-confidence search intents', as
   await search.fill('逆向');
   await expect(page.locator('.card').first().locator('.name')).toHaveText('reverse-skill');
 });
+
+test('Car street-scene reference is searchable and explicitly not an imported map', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('#search').fill('Cinematic City Blender');
+  const card = page.locator('.card').filter({ has:page.getByText('Cinematic City Blender', { exact:true }) });
+  await expect(card).toHaveCount(1);
+  await card.locator('.card-detail-hit').click();
+  const dialog=page.locator('#resource-detail-dialog');
+  await expect(page).toHaveURL(/resource=cinematic-city-blender/);
+  await expect(dialog).toContainText('不匯入曼哈頓地圖');
+  await expect(dialog.getByRole('link',{name:/立面與街道細節/})).toHaveAttribute('href',/Prithvi-Web\/cinematic-city-blender/);
+  await page.reload();
+  await expect(dialog).toBeVisible();
+});
