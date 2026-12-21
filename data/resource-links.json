@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "links": {
     "tt-a1i-archify": [
       {
@@ -2030,6 +2030,32 @@
         "kind": "documentation",
         "url": "https://github.com/Jakeschincariol/day-trader-skill/blob/main/trader-risk/SKILL.md",
         "description": "專案的風控檢查和拒絕條件設計文件，供研究參考。"
+      }
+    ],
+    "cinematic-city-blender": [
+      {
+        "label": "鏡位與街廓比例",
+        "kind": "documentation",
+        "url": "https://github.com/Prithvi-Web/cinematic-city-blender/blob/e507bb439a4e7f8b549265dad5738ed6b8b5b3d0/docs/02-matchmove.md",
+        "description": "比較鏡位、透視與街廓比例的做法；不把電影畫面當台灣道路測量資料。"
+      },
+      {
+        "label": "立面與街道細節",
+        "kind": "documentation",
+        "url": "https://github.com/Prithvi-Web/cinematic-city-blender/blob/e507bb439a4e7f8b549265dad5738ed6b8b5b3d0/docs/05-modelling-detail.md",
+        "description": "參考模組化立面及有層次的街景細節。"
+      },
+      {
+        "label": "畫面審查方法",
+        "kind": "documentation",
+        "url": "https://github.com/Prithvi-Web/cinematic-city-blender/blob/e507bb439a4e7f8b549265dad5738ed6b8b5b3d0/docs/10-review.md",
+        "description": "借用同視角前後對照的方法驗收街景。"
+      },
+      {
+        "label": "MIT 程式授權",
+        "kind": "documentation",
+        "url": "https://github.com/Prithvi-Web/cinematic-city-blender/blob/e507bb439a4e7f8b549265dad5738ed6b8b5b3d0/LICENSE",
+        "description": "上游程式授權原文；引用程式碼仍須保留授權與版權聲明。"
       }
     ]
   }

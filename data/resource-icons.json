@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "icons": {
     "emil-kowalski-skills": {
       "url": "https://github.com/emilkowalski.png?size=256",
@@ -473,6 +473,10 @@
     "jakeschincariol-day-trader-skill": {
       "url": "https://github.com/Jakeschincariol.png?size=256",
       "source": "github-owner-avatar-256"
+    },
+    "cinematic-city-blender": {
+      "url": "https://github.com/Prithvi-Web.png?size=256",
+      "source": "github-owner-avatar-256-fallback-no-project-logo"
     }
   }
 }
